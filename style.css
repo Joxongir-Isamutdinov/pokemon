@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #212529;
+}
+.h1{
+    text-align: center;
+    font-size: 60px;
+    margin: 40px 0 ;
+    color: white;
+}
+.controls{
+    width: 1440px;
+    border: 2px solid red;
+    margin:  0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.controls input, .controls select{
+    width: 25%;
+    height: 40px;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.btn{
+    width: 20%;
+    height: 40px;
+    background-color: green;
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    border-radius: 5px;
+}
+.kartochki{
+    width: 1440px;
+    border: 2px solid red;
+    margin:  0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card{
+    width: 250px;
+    height: 380px;
+    background-color: #FFFF00;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
